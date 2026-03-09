@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+/* ─── Reset ─── */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-thumb { background: var(--accent-fade); border-radius: 3px; }
+
+/* ─── Keyframes ─── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(32px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideRight {
+  from { opacity: 0; transform: translateX(-36px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.94); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes ping {
+  0%       { transform: scale(1); opacity: 1; }
+  75%, 100% { transform: scale(2); opacity: 0; }
+}
+
+@keyframes moveRight {
+  0%   { left: 0; }
+  100% { left: calc(100% - 12px); }
+}
+
+/* ─── Animation Classes ─── */
+.fu { animation: fadeUp .7s ease forwards; }
+.fi { animation: fadeIn .6s ease forwards; }
+.sr { animation: slideRight .7s ease forwards; }
+.si { animation: scaleIn .5s ease forwards; }
+
+.d1 { animation-delay: .1s; opacity: 0; }
+.d2 { animation-delay: .2s; opacity: 0; }
+.d3 { animation-delay: .3s; opacity: 0; }
+.d4 { animation-delay: .4s; opacity: 0; }
+.d5 { animation-delay: .5s; opacity: 0; }
+.d6 { animation-delay: .6s; opacity: 0; }
+
+/* ─── Interactive States ─── */
+.svc-card:hover {
+  border-color: var(--accent) !important;
+  transform: translateY(-4px);
+}
+
+.step-card:hover {
+  background: var(--card) !important;
+}
+
+.nav-a:hover {
+  color: var(--accent) !important;
+}
+
+.cta-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 44px var(--accent-fade);
+}
+
+.area-chip:hover {
+  transform: scale(1.03);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .hero-h1 { font-size: 36px !important; }
+  .svc-grid { grid-template-columns: 1fr !important; }
+  .step-grid { grid-template-columns: 1fr !important; }
+  .cover-grid { grid-template-columns: 1fr 1fr !important; }
+  .stats-grid { grid-template-columns: 1fr 1fr !important; }
+  .test-grid { grid-template-columns: 1fr !important; }
+  .hero-flex { flex-direction: column !important; }
+  .footer-grid { grid-template-columns: 1fr !important; text-align: center; }
+  .nav-d { display: none !important; }
+  .mob-b { display: flex !important; }
+  .sec { padding: 80px 20px !important; }
+}

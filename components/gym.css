@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Bebas+Neue&display=swap');
+
+/* ─── Reset ─── */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-thumb { background: var(--accent-fade); border-radius: 3px; }
+
+/* ─── Keyframes ─── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(36px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideRight {
+  from { opacity: 0; transform: translateX(-40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.93); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.5; }
+}
+
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes energyPulse {
+  0%, 100% { box-shadow: 0 0 0 0 var(--accent-fade); }
+  50%      { box-shadow: 0 0 0 20px transparent; }
+}
+
+/* ─── Animation Classes ─── */
+.fu { animation: fadeUp .7s ease forwards; }
+.fi { animation: fadeIn .6s ease forwards; }
+.sr { animation: slideRight .7s ease forwards; }
+.si { animation: scaleIn .6s ease forwards; }
+
+.d1 { animation-delay: .1s; opacity: 0; }
+.d2 { animation-delay: .2s; opacity: 0; }
+.d3 { animation-delay: .3s; opacity: 0; }
+.d4 { animation-delay: .4s; opacity: 0; }
+.d5 { animation-delay: .5s; opacity: 0; }
+.d6 { animation-delay: .6s; opacity: 0; }
+
+/* ─── Interactive States ─── */
+.class-card:hover {
+  border-color: var(--accent) !important;
+  transform: translateY(-4px);
+}
+
+.trainer-card:hover {
+  transform: translateY(-6px);
+}
+
+.plan-card:hover {
+  transform: translateY(-4px);
+}
+
+.nav-link:hover {
+  color: var(--accent) !important;
+}
+
+.join-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 44px var(--accent-fade);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .hero-title { font-size: 56px !important; }
+  .class-grid { grid-template-columns: 1fr !important; }
+  .trainer-grid { grid-template-columns: 1fr 1fr !important; }
+  .plan-grid { grid-template-columns: 1fr !important; }
+  .stats-row { grid-template-columns: 1fr 1fr !important; }
+  .footer-cols { grid-template-columns: 1fr !important; text-align: center; }
+  .nav-desk { display: none !important; }
+  .mob-btn { display: flex !important; }
+  .about-flex { flex-direction: column !important; }
+  .sec { padding: 80px 20px !important; }
+}
